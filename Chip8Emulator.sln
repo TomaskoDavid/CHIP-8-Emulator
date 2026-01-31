@@ -1,0 +1,30 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chip8Emulator.Tests", "Chip8Emulator.Tests\Chip8Emulator.Tests.csproj", "{96C82AF2-89BF-473E-AEC5-4D29FD079010}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chip8Emulator", "Chip8Emulator\Chip8Emulator.csproj", "{2B78E9B4-3549-4870-BCAD-ADE80B49BAC8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{96C82AF2-89BF-473E-AEC5-4D29FD079010}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96C82AF2-89BF-473E-AEC5-4D29FD079010}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96C82AF2-89BF-473E-AEC5-4D29FD079010}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96C82AF2-89BF-473E-AEC5-4D29FD079010}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B78E9B4-3549-4870-BCAD-ADE80B49BAC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B78E9B4-3549-4870-BCAD-ADE80B49BAC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B78E9B4-3549-4870-BCAD-ADE80B49BAC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B78E9B4-3549-4870-BCAD-ADE80B49BAC8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E34C8073-34F7-4668-97D3-E90E51DEA53F}
+	EndGlobalSection
+EndGlobal
