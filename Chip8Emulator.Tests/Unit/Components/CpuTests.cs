@@ -1,4 +1,4 @@
-namespace Chip8Emulator.Tests;
+namespace Chip8Emulator.Tests.Unit.Components;
 using Chip8Emulator;
 public class CpuTests
 {

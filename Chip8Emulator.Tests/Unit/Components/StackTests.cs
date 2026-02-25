@@ -1,4 +1,4 @@
-namespace Chip8Emulator.Tests;
+namespace Chip8Emulator.Tests.Unit.Components;
 public class StackTests
 {
     [Fact]

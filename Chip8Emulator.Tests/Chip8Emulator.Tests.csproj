@@ -26,4 +26,8 @@
     <ProjectReference Include="..\Chip8Emulator\Chip8Emulator.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Unit/Instructions/" />
+  </ItemGroup>
+
 </Project>
