@@ -24,4 +24,7 @@ public static class CpuConstants
     };
 
     public const ushort StackSize = 32;
+    public const ushort InstructionNibbleCount = 4;
+    public const string ProgramFileName = "Program.ch8";
+    public const int ProgramStartAddress = 0x200; 
 }
